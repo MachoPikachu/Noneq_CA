@@ -2,7 +2,7 @@
 
 An interactive cellular automaton for exploring non-equilibrium statistical mechanics. Each cell holds an 8-bit value and updates via a hash-mixed neighbourhood rule. The system is visualised through a **surprisal map** — cells are coloured by how statistically unexpected their local neighbourhood pattern is.
 
-**[▶ Run in browser](https://YOURUSERNAME.github.io/ca-nonequilibrium/ca.html)**
+**[▶ Run in browser](https://MachoPikachu.github.io/Noneq_CA/ca.html)**
 
 ![screenshot placeholder](screenshot.png)
 
